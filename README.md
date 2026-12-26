@@ -41,7 +41,7 @@
 `.env.example`을 `.env`로 복사하고 사용할 LLM을 설정합니다.
 
 ```
-docker compose up --build
+docker compose --profile dev up --build
 ```
 
 - 화면
